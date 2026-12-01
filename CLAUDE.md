@@ -4,7 +4,7 @@ Follow the editing and evidence rules in AGENTS.md.
 
 Do this only when the owner asks, for example: "從 GitHub 更新 Campo dei Fiori 頁面" or "publish the atlas from the repo".
 
-1. Pull the latest `main` and run `node check.mjs`. Stop and report if it fails.
+1. Clone or pull the latest `main` of https://github.com/pdbl8951-glitch/Campo-dei-Fiori-dataflow (public; read access is enough to publish). Run `node check.mjs`. Stop and report if it fails.
 2. Read the artifact's state with `get_artifact`:
    - slug: `56623c24-9cab-4744-9a33-6e13e679792b`
    - The result gives the live version, read mode and title.
