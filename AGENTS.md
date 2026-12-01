@@ -56,7 +56,7 @@ The live page is a claude.ai artifact: https://claude.ai/artifact/Bfgtop2NVPvKAD
 Run the check, and fix everything it reports:
 
 ```
-node tools/check.mjs
+node check.mjs
 ```
 
 It needs only Node 18 or later, and checks:

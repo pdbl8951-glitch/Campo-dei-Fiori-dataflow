@@ -1,9 +1,9 @@
-// Checks index.html before it is published. Run: node tools/check.mjs
+// Checks index.html before it is published. Run: node check.mjs
 // No dependencies. Exits with code 1 if anything is wrong.
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
 
-const file = new URL("../index.html", import.meta.url);
+const file = new URL("./index.html", import.meta.url);
 const html = readFileSync(file, "utf8");
 const errors = [];
 const fail = (msg) => errors.push(msg);
